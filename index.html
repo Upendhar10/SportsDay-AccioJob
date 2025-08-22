@@ -13,24 +13,13 @@
     <main>
       <div class="StatusControls">
         <section id="ControlBtns">
-          <button>Start</button>
-          <button>Stop</button>
-          <button>Restart</button>
+          <button id="StartBtn">Start</button>
+          <button id="RestartBtn">Restart</button>
         </section>
-        <section id="StatusLog" aria-live="polite">
-          <p>Sports Day started</p>
-          <p>Race 100M begins</p>
-          <p>Race 100M ends</p>
-          <p>Long Jump Begins</p>
-          <p>Long Jump ends</p>
-          <p>High Jump begins</p>
-          <p>High Jump ends</p>
-          <p>Award Cermony</p>
-          <p>SPORTS Day ended!</p>
-        </section>
+        <section id="StatusLog" aria-live="polite"></section>
       </div>
 
-      <div>
+      <div class="ScoreboardResults">
         <section id="scoreboard">
           <table border="1">
             <thead>
@@ -44,32 +33,30 @@
             <tbody>
               <tr>
                 <th>Race 100M</th>
-                <td>10</td>
-                <td>20</td>
-                <td>30</td>
+                <td id="Race100MRed">0</td>
+                <td id="Race100MBlue">0</td>
+                <td id="Race100MGreen">0</td>
               </tr>
               <tr>
                 <th>Long Jump</th>
-                <td>10</td>
-                <td>20</td>
-                <td>30</td>
+                <td id="LongJumpRed">0</td>
+                <td id="LongJumpBlue">0</td>
+                <td id="LongJumpGreen">0</td>
               </tr>
               <tr>
                 <th>High Jump</th>
-                <td>10</td>
-                <td>20</td>
-                <td>30</td>
+                <td id="HighJumpRed">0</td>
+                <td id="HighJumpBlue">0</td>
+                <td id="HighJumpGreen">0</td>
               </tr>
               <th>Total</th>
-              <td>60</td>
-              <td>60</td>
-              <td>60</td>
+              <td id="TotalScoreRed">0</td>
+              <td id="TotalScoreBlue">0</td>
+              <td id="TotalScoreGreen">0</td>
             </tbody>
           </table>
         </section>
-        <section id="Results">
-          <p>The Winner is "Team Red!"</p>
-        </section>
+        <section id="Results"></section>
       </div>
     </main>
     <footer>
